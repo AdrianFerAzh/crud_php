@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #007bff;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+}
+
+.btn, .edit, .hapus, button {
+  padding: 7px 12px;
+  border-radius: 5px;
+  color: white;
+}
+
+.btn {
+  background: #28a745;
+}
+
+.edit {
+  background: #007bff;
+}
+
+.hapus {
+  background: #dc3545;
+}
+
+.btn-kembali {
+  display: inline-block;
+  margin-top: 10px;
+  background: gray;
+  color: white;
+  padding: 7px 10px;
+  border-radius: 5px;
+}
+
+button {
+  background: #28a745;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #218838;
+}
